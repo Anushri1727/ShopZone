@@ -4,9 +4,10 @@ import ProductDetailsPage from "./pages/ProductDetailPage"
 import CartPage from "./pages/Cartpage"
 import CheckoutPage from "./pages/CheckoutPage"
 import Navbar from "./components/Navbar/Navbar"
-
+import {CartProvider}  from "./context/CartContext"
 function App(){
   return (
+    <CartProvider>
     <BrowserRouter>
     <Navbar/>
       <Routes>
@@ -16,6 +17,7 @@ function App(){
         <Route path="/checkout" element={<CheckoutPage/>} />
       </Routes>
     </BrowserRouter>
+    </CartProvider>
   )
 }
 export default App

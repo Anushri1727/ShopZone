@@ -2,9 +2,10 @@ import { Storefront } from '@mui/icons-material'
 import {AppBar, Badge, IconButton, Toolbar,Typography} from '@mui/material'
 import {Link} from 'react-router-dom'
 import { Storefront as StorefrontIcon, ShoppingCart as ShoppingCartIcon } from '@mui/icons-material';
+import useCart from '../../hooks/useCart'
 
 const Navbar = () => {
-    const cartCount = 0; // Replace with actual cart count from state or context
+    const {itemCount} = useCart();// Replace with actual cart count from state or context
     return (
         <AppBar position='sticky' sx={{bgcolor:'#1a1a2e'}}>
             <Toolbar sx={{display:'flex', justifyContent:'space-between'}}>
@@ -16,7 +17,7 @@ const Navbar = () => {
                 </Link>
                 <Link to='/cart' >
                 <IconButton>
-                    <Badge badgeContent={cartCount} color="error">
+                    <Badge badgeContent={itemCount} color="error">
                         <ShoppingCartIcon sx={{color: '#fff'}}/>
                     </Badge>
                 </IconButton>
