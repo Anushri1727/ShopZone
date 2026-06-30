@@ -1,24 +1,24 @@
 export const products = [
-    {
-        id:1,
-        name:"Nike Air Force 1",
-        price: 90,
-        category:"shoes",
-        rating: 4.5,
-        reviews: 120,
-        image:"https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/3e0f5c6b-4d8a-4e2c-9f7e-1f3b5c6e5f1a/air-force-1-07-shoe-KyTwkz.png",
-        description:"The Nike Air Force 1 is a classic basketball shoe that has become a cultural icon. It features a leather upper, a cushioned midsole, and a rubber outsole for traction.",
-        inStock: true,
-        badge: "New",
-    },
-     {
+  {
+    id: 1,
+    name: "Nike Air Force 1",
+    price: 7999,
+    category: "shoes",
+    rating: 4.5,
+    reviews: 120,
+    image: "https://placehold.co/300x300?text=Nike+Air+Force+1",
+    description: "The Nike Air Force 1 is a classic basketball shoe that has become a cultural icon. It features a leather upper, a cushioned midsole, and a rubber outsole for traction.",
+    inStock: true,
+    badge: "new",
+  },
+  {
     id: 2,
     name: "Levi's 501 Jeans",
     price: 2999,
     category: "clothing",
     rating: 4.2,
     reviews: 89,
-    image: "https://via.placeholder.com/300x300?text=Levis",
+    image: "https://placehold.co/300x300?text=Levis+501",
     description: "Classic straight fit jeans",
     inStock: true,
     badge: null
@@ -30,7 +30,7 @@ export const products = [
     category: "electronics",
     rating: 4.0,
     reviews: 342,
-    image: "https://via.placeholder.com/300x300?text=boAt",
+    image: "https://placehold.co/300x300?text=boAt+Rockerz",
     description: "Wireless headphones with 15hr battery",
     inStock: true,
     badge: "new"
@@ -42,7 +42,7 @@ export const products = [
     category: "accessories",
     rating: 4.7,
     reviews: 56,
-    image: "https://via.placeholder.com/300x300?text=Fossil",
+    image: "https://placehold.co/300x300?text=Fossil+Gen+6",
     description: "Smartwatch with Wear OS",
     inStock: false,
     badge: "sale"
@@ -54,7 +54,7 @@ export const products = [
     category: "accessories",
     rating: 4.3,
     reviews: 210,
-    image: "https://via.placeholder.com/300x300?text=Wildcraft",
+    image: "https://placehold.co/300x300?text=Wildcraft",
     description: "Water resistant trekking backpack",
     inStock: true,
     badge: null
@@ -66,7 +66,7 @@ export const products = [
     category: "electronics",
     rating: 4.9,
     reviews: 478,
-    image: "https://via.placeholder.com/300x300?text=Sony",
+    image: "https://placehold.co/300x300?text=Sony+WH-1000XM5",
     description: "Industry-leading noise cancelling headphones",
     inStock: true,
     badge: "bestseller"
@@ -78,11 +78,11 @@ export const products = [
     category: "shoes",
     rating: 4.5,
     reviews: 128,
-    image: "https://via.placeholder.com/300x300?text=Nike",
+    image: "https://placehold.co/300x300?text=Nike+Air+Max+270",
     description: "Lightweight running shoe with Air Max cushioning",
     inStock: true,
     badge: "bestseller"
   },
 ]
 
-export const categories = ["all", "shoes", "clothing", "electronics", "accessories"];
+export const categories = ["all", "shoes", "clothing", "electronics", "accessories"]

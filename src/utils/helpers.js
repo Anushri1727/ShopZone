@@ -1,4 +1,4 @@
-export const formatePrice = (price) => {
+export const formatPrice = (price) => {
     return `₹${price.toLocaleString('en-In')}`;
 }
 
