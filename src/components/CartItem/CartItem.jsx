@@ -11,7 +11,7 @@ const CartItem = ({ item }) => {
 
   const handleDecrease = () => {
     if (item.qty === 1) {
-      removeItem(item.id)  // 👈 if qty hits 0, just remove it entirely
+      removeItem(item.id)  
     } else {
       updateQty(item.id, item.qty - 1)
     }

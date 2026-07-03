@@ -15,7 +15,6 @@ const ProductDetailPage = () => {
   const { addItem, isInCart } = useCart()
   const [qty, setQty] = useState(1)
 
-  // 👈 Number(id) — converting string param to number for comparison
   const product = products.find(p => p.id === Number(id))
 
   // Guard clause — product not found

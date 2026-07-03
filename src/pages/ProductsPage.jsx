@@ -87,9 +87,9 @@ const ProductsPage = () => {
         </Box>
       ) : (
         // Product grid
-        <Grid container spacing={3} alignItems="stretch">
+        <Grid container spacing={3} sx={{ alignItems: 'stretch' }}>
           {filteredProducts.map(product => (
-            <Grid item xs={12} sm={6} md={4} lg={3} key={product.id} sx={{ display: 'flex' }}>
+            <Grid xs={12} sm={6} md={4} lg={3} key={product.id} sx={{ display: 'flex' }}>
               <ProductCard product={product} />
             </Grid>
           ))}
