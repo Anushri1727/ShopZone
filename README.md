@@ -1,16 +1,51 @@
-# React + Vite
+# ShopZone — E-Commerce UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A fully functional e-commerce frontend built with React, MUI, and Tailwind CSS.
+Live demo: [[shopzone.vercel.app](https://sports-shop-zone.vercel.app/)]
 
-Currently, two official plugins are available:
+## Features
+- Product listing with search, category filters, and sort
+- Product detail page with quantity selector
+- Cart with add/remove/update quantity — persists on refresh
+- Checkout with form validation and simulated order submission
+- Responsive design — works on mobile, tablet, desktop
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+| Tech | Usage |
+|------|-------|
+| React 18 | UI library |
+| Vite | Build tool |
+| MUI v6 | Component library |
+| Tailwind CSS v3 | Utility styling |
+| React Router v6 | Client-side routing |
+| Context API + useReducer | Cart state management |
+| localStorage | Cart persistence |
+| react-hot-toast | Notifications |
 
-## React Compiler
+## Key Concepts Used
+- `useReducer` for predictable cart state (ADD, REMOVE, UPDATE_QTY, CLEAR)
+- `useContext` + custom `useCart()` hook — no prop drilling
+- `useMemo` for filtered/sorted product list performance
+- Controlled components + form validation with regex
+- `async/await` with simulated API for order submission
+- `useParams` for dynamic product detail routing
+- localStorage sync via `useEffect`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
+```bash
+git clone https://github.com/YOUR_USERNAME/shopzone
+cd shopzone
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Structure
+```
+src/
+├── components/    # Reusable UI (Navbar, ProductCard, CartItem)
+├── pages/         # Route-level components
+├── context/       # CartContext with useReducer
+├── hooks/         # useCart, useProducts custom hooks
+├── data/          # Mock product data
+└── utils/         # formatPrice helper
+```

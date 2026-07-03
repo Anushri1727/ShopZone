@@ -48,7 +48,7 @@ const ProductDetailPage = () => {
       <Grid container spacing={5}>
 
         {/* Left — image */}
-        <Grid item xs={12} md={6}>
+        <Grid xs={12} md={6}>
           <Box
             component="img"
             src={product.image}
@@ -58,7 +58,7 @@ const ProductDetailPage = () => {
         </Grid>
 
         {/* Right — details */}
-        <Grid item xs={12} md={6}>
+        <Grid xs={12} md={6}>
           {product.badge && (
             <Chip
               label={product.badge.toUpperCase()}

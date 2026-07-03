@@ -5,10 +5,15 @@ import CartPage from "./pages/Cartpage"
 import CheckoutPage from "./pages/CheckoutPage"
 import Navbar from "./components/Navbar/Navbar"
 import {CartProvider}  from "./context/CartContext"
+import { Toaster } from "react-hot-toast"
 function App(){
   return (
     <CartProvider>
     <BrowserRouter>
+    <Toaster                         
+          position="top-right"
+          toastOptions={{ duration: 2000 }}
+        />
     <Navbar/>
       <Routes>
         <Route path="/" element={<ProductsPage/>} />
